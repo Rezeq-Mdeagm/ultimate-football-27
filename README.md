@@ -2,11 +2,23 @@
 
 A 3D football match simulation that runs in the browser, with a dedicated authoritative server for online play.
 
+![Main menu over a live match in a packed stadium](docs/images/main-menu.jpg)
+
     npm install
     npm start          # http://localhost:2727
     npm test           # physics, laws of the game, full matches, multiplayer
 
 Node 20 or newer. Friends on the same network open `http://<your-ip>:2727`. For play over the internet, put the server on any Node host with WebSocket support behind HTTPS. `PORT` sets the port.
+
+## Screenshots
+
+All taken from the running game on the High graphics setting.
+
+| | |
+|---|---|
+| ![Two star players side by side with team ratings](docs/images/team-selection.jpg)<br>Team selection | ![Broadcast view of open play with scoreboard and radar](docs/images/open-play.jpg)<br>Open play, broadcast camera |
+| ![Scorer running to celebrate with a goal banner](docs/images/goal-celebration.jpg)<br>Goal celebration | ![Ball in the net seen from behind the goal](docs/images/goal-replay.jpg)<br>Goal replay |
+| ![Free kick taker facing a four-man wall](docs/images/free-kick.jpg)<br>Free kick | ![Match under floodlights in the rain](docs/images/rain-at-night.jpg)<br>Rain at night |
 
 ## Why not Unreal Engine 5
 
